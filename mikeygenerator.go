@@ -19,7 +19,7 @@ import (
 	"github.com/profmugomes/mgsmartflow/v3"
 )
 
-const VERSION_APP string = "1.1.0"
+const VERSION_APP string = "3.0.0"
 var a fyne.App
 
 func generateKey(maiuscula bool, minuscula bool, numeros bool, caracteresespeciais bool, tamanhosegmento int, tamanhochave int) string {
