@@ -1,12 +1,6 @@
 # MiKeyGenerator
 
-Gerador de chaves de segurança.
-
-## Funcionalidades
-
-- Geração de chaves no formato `XXXXX-XXXXX-XXXXX-XXXXX-XXXXX`
-- Copiar chave para a área de transferência
-- Salvar chave em arquivo de texto (`.txt`)
+MiKeyGenerator é um software para gerar chaves com e sem segmentos.
 
 ## Information
 
@@ -17,6 +11,12 @@ Gerador de chaves de segurança.
 ### Linux
 
 - Ubuntu 26.04 or higher
+- Graphics: GPU with OpenGL support (required for 3D acceleration)
+
+### Windows
+
+- Windows 10 or higher
+- Graphics: GPU with OpenGL support (required for 3D acceleration)
 
 ## 👤 Autor
 
